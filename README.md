@@ -14,7 +14,7 @@ The following inputs can be used to configure the action:
 | Input               | Description                                                                          | Default                  | Required |
 | ------------------- | ------------------------------------------------------------------------------------ | ------------------------ | -------- |
 | `args`              | Arguments to pass to the ubc command. If provided, ubc will be invoked immediately.  | `''`                     | No       |
-| `version`           | The version of the `ubc` CLI to install. Use `latest` for the latest version.        | `0.19.0`                 | No       |
+| `version`           | The version of the `ubc` CLI to install. Use `latest` for the latest version.        | `0.19.1`                 | No       |
 | `license-key`       | The ubCode license key. Recommended to be passed via secrets.                        | `''`                     | No       |
 | `license-user`      | The ubCode license user. Recommended to be passed via secrets.                       | `''`                     | No       |
 | `working-directory` | The working directory to run the `ubc` command in. Defaults to the repository root.  | `${{ github.workspace }}`| No       |
