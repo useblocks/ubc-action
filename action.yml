@@ -10,9 +10,9 @@ author: 'useblocks'
 # This allows for flexible and configurable behavior.
 inputs:
   version:
-    description: 'The version of the ubc CLI to install (e.g., 0.19.1). Use "latest" for the latest version.'
+    description: 'The version of the ubc CLI to install (e.g., 0.27.0). Use "latest" for the latest version.'
     required: false
-    default: '0.19.1' # Pinning to a known stable version by default is a best practice.
+    default: '0.27.0' # Pinning to a known stable version by default is a best practice.
   license-key:
     description: 'The ubCode license key. Recommended to be passed via secrets.'
     required: false
